@@ -27,6 +27,7 @@ const asyncProviderMap: AsyncProviderMap = {
 	hygraph: () => import("./providers/hygraph.ts"),
 	imageengine: () => import("./providers/imageengine.ts"),
 	imagekit: () => import("./providers/imagekit.ts"),
+	pixelvault: () => import("./providers/pixelvault.ts"),
 	imgix: () => import("./providers/imgix.ts"),
 	ipx: () => import("./providers/ipx.ts"),
 	keycdn: () => import("./providers/keycdn.ts"),
