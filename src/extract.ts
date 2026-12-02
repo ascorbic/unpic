@@ -26,6 +26,7 @@ import { extract as keycdn } from "./providers/keycdn.ts";
 import { extract as kontentai } from "./providers/kontent.ai.ts";
 import { extract as netlify } from "./providers/netlify.ts";
 import { extract as nextjs } from "./providers/nextjs.ts";
+import { extract as pixelvault } from "./providers/pixelvault.ts";
 import { extract as scene7 } from "./providers/scene7.ts";
 import { extract as shopify } from "./providers/shopify.ts";
 import { extract as storyblok } from "./providers/storyblok.ts";
@@ -50,6 +51,7 @@ export const parsers: URLExtractorMap = {
 	hygraph,
 	imageengine,
 	imagekit,
+	pixelvault,
 	imgix,
 	ipx,
 	keycdn,
