@@ -23,6 +23,7 @@
 		"./providers/kontent.ai": "./src/providers/kontent.ai.ts",
 		"./providers/netlify": "./src/providers/netlify.ts",
 		"./providers/nextjs": "./src/providers/nextjs.ts",
+		"./providers/pixelvault": "./src/providers/pixelvault.ts",
 		"./providers/scene7": "./src/providers/scene7.ts",
 		"./providers/shopify": "./src/providers/shopify.ts",
 		"./providers/storyblok": "./src/providers/storyblok.ts",
