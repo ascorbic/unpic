@@ -223,6 +223,7 @@ const url = transform(
 - Kontent.ai `kontent.ai`
 - Netlify `netlify`
 - Next.js image service `nextjs`
+- PixelVault `pixelvault`
 - Shopify `shopify`
 - Storyblok `storyblok`
 - Supabase `supabase`
