@@ -19,6 +19,7 @@ import { transform as keycdn } from "./providers/keycdn.ts";
 import { transform as kontentai } from "./providers/kontent.ai.ts";
 import { transform as netlify } from "./providers/netlify.ts";
 import { transform as nextjs } from "./providers/nextjs.ts";
+import { transform as pixelvault } from "./providers/pixelvault.ts";
 import { transform as scene7 } from "./providers/scene7.ts";
 import { transform as shopify } from "./providers/shopify.ts";
 import { transform as storyblok } from "./providers/storyblok.ts";
@@ -53,6 +54,7 @@ const transformerMap: URLTransformerMap = {
 	hygraph,
 	imageengine,
 	imagekit,
+	pixelvault,
 	imgix,
 	ipx,
 	keycdn,

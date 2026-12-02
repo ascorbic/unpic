@@ -30,6 +30,7 @@ import type { KeyCDNOperations } from "./keycdn.ts";
 import type { KontentAiOperations } from "./kontent.ai.ts";
 import type { NetlifyOperations, NetlifyOptions } from "./netlify.ts";
 import type { NextjsOperations, NextjsOptions } from "./nextjs.ts";
+import type { PixelVaultOperations } from "./pixelvault.ts";
 import type { Scene7Operations } from "./scene7.ts";
 import type { ShopifyOperations } from "./shopify.ts";
 import type { StoryblokOperations } from "./storyblok.ts";
@@ -60,6 +61,7 @@ export interface ProviderOperations {
 	"kontent.ai": KontentAiOperations;
 	netlify: NetlifyOperations;
 	nextjs: NextjsOperations;
+	pixelvault: PixelVaultOperations;
 	scene7: Scene7Operations;
 	shopify: ShopifyOperations;
 	storyblok: StoryblokOperations;
@@ -91,6 +93,7 @@ export interface ProviderOptions {
 	"kontent.ai": undefined;
 	netlify: NetlifyOptions;
 	nextjs: NextjsOptions;
+	pixelvault: undefined;
 	scene7: undefined;
 	shopify: undefined;
 	storyblok: undefined;

@@ -60,7 +60,8 @@ export type ImageCdn =
 	| "supabase"
 	| "hygraph"
 	| "appwrite"
-	| "wsrv";
+	| "wsrv"
+	| "pixelvault";
 
 export const SupportedProviders: Record<ImageCdn, string> = {
 	appwrite: "Appwrite",
@@ -83,6 +84,7 @@ export const SupportedProviders: Record<ImageCdn, string> = {
 	"kontent.ai": "Kontent.ai",
 	netlify: "Netlify Image CDN",
 	nextjs: "Next.js image service",
+	pixelvault: "PixelVault",
 	scene7: "Adobe Dynamic Media / Scene7",
 	shopify: "Shopify",
 	storyblok: "Storyblok",
