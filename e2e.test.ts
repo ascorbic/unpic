@@ -10,7 +10,10 @@ Deno.test("E2E tests", async (t) => {
 		// ImageEngine is really flaky, so ignore it, and the supabase example is
 		// broken
 		const ignore = ["imageengine", "supabase"].includes(cdn);
+		// PixelVault snaps widths to a fixed set (100 becomes 128), so the exact
+		// 100x50 check does not apply. The aspect ratio is still kept.
 		const ignoreAspectRatio = [
+			"pixelvault",
 			"imageengine",
 			"supabase",
 			"vercel",
