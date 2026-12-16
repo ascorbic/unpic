@@ -141,6 +141,19 @@ const { operationsGenerator, operationsParser } = createOperationsHandlers<
 	},
 });
 
+const HAS_PROTOCOL = /^https?:\/\//i;
+
+/**
+ * Formats a source URL for wsrv.nl's `url` parameter.
+ *
+ * wsrv.nl fetches a source without a protocol over plain HTTP, so `http://`
+ * can be dropped to keep URLs short, but `https://` must be kept or origins
+ * that only serve HTTPS (such as Google Cloud Storage buckets) fail to load.
+ */
+function toWsrvSource(src: string): string {
+	return src.replace(/^http:\/\//i, "");
+}
+
 export const extract: URLExtractor<"wsrv"> = (url) => {
 	const urlObj = toUrl(url);
 
@@ -149,10 +162,9 @@ export const extract: URLExtractor<"wsrv"> = (url) => {
 		return null;
 	}
 
-	let src = srcParam;
-	if (!src.startsWith("http://") && !src.startsWith("https://")) {
-		src = "https://" + src;
-	}
+	// wsrv.nl fetches a source without a protocol over plain HTTP, so report
+	// it as such. Only an explicit `https://` prefix makes it use HTTPS.
+	const src = HAS_PROTOCOL.test(srcParam) ? srcParam : `http://${srcParam}`;
 
 	urlObj.searchParams.delete("url");
 
@@ -168,8 +180,7 @@ export const generate: URLGenerator<"wsrv"> = (src, operations) => {
 	const url = new URL("https://wsrv.nl/");
 
 	const srcUrl = typeof src === "string" ? src : src.toString();
-	const cleanSrc = srcUrl.replace(/^https?:\/\//, "");
-	url.searchParams.set("url", cleanSrc);
+	url.searchParams.set("url", toWsrvSource(srcUrl));
 
 	const params = operationsGenerator(operations);
 	const searchParams = new URLSearchParams(params);
