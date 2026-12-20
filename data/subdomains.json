@@ -12,5 +12,6 @@
 	"cloudimg.io": "cloudimage",
 	"ucarecdn.com": "uploadcare",
 	"supabase.co": "supabase",
-	"graphassets.com": "hygraph"
+	"graphassets.com": "hygraph",
+	".tiny.pictures": "tiny.pictures"
 }

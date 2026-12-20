@@ -12,5 +12,6 @@
 	"images.contentstack.io": "contentstack",
 	"ucarecdn.com": "uploadcare",
 	"imagedelivery.net": "cloudflare_images",
-	"wsrv.nl": "wsrv"
+	"wsrv.nl": "wsrv",
+	"tiny.pictures": "tiny.pictures"
 }

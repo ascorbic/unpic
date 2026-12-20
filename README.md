@@ -226,6 +226,7 @@ const url = transform(
 - Shopify `shopify`
 - Storyblok `storyblok`
 - Supabase `supabase`
+- tiny.pictures `tiny.pictures`
 - Uploadcare `uploadcare`
 - Vercel `vercel`
 - WordPress.com and Jetpack Site Accelerator `wordpress`

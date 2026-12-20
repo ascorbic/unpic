@@ -34,6 +34,10 @@ import type { Scene7Operations } from "./scene7.ts";
 import type { ShopifyOperations } from "./shopify.ts";
 import type { StoryblokOperations } from "./storyblok.ts";
 import type { SupabaseOperations } from "./supabase.ts";
+import type {
+	TinyPicturesOperations,
+	TinyPicturesOptions,
+} from "./tiny.pictures.ts";
 import type { UploadcareOperations, UploadcareOptions } from "./uploadcare.ts";
 import type { VercelOperations, VercelOptions } from "./vercel.ts";
 import type { WordPressOperations } from "./wordpress.ts";
@@ -64,6 +68,7 @@ export interface ProviderOperations {
 	shopify: ShopifyOperations;
 	storyblok: StoryblokOperations;
 	supabase: SupabaseOperations;
+	"tiny.pictures": TinyPicturesOperations;
 	uploadcare: UploadcareOperations;
 	vercel: VercelOperations;
 	wordpress: WordPressOperations;
@@ -95,6 +100,7 @@ export interface ProviderOptions {
 	shopify: undefined;
 	storyblok: undefined;
 	supabase: undefined;
+	"tiny.pictures": TinyPicturesOptions;
 	uploadcare: UploadcareOptions;
 	vercel: VercelOptions;
 	wordpress: undefined;

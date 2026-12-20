@@ -60,7 +60,8 @@ export type ImageCdn =
 	| "supabase"
 	| "hygraph"
 	| "appwrite"
-	| "wsrv";
+	| "wsrv"
+	| "tiny.pictures";
 
 export const SupportedProviders: Record<ImageCdn, string> = {
 	appwrite: "Appwrite",
@@ -87,6 +88,7 @@ export const SupportedProviders: Record<ImageCdn, string> = {
 	shopify: "Shopify",
 	storyblok: "Storyblok",
 	supabase: "Supabase",
+	"tiny.pictures": "tiny.pictures",
 	uploadcare: "Uploadcare",
 	vercel: "Vercel",
 	wordpress: "WordPress",
